@@ -8,8 +8,8 @@ const Footer = () => {
 
   return (
     <footer className="relative overflow-hidden">
+    <footer className="relative overflow-hidden bg-background">
       {/* Background */}
-      <div className="absolute inset-0 bg-foreground" />
       <div className="absolute inset-0 bg-mesh opacity-5" />
       
       <div className="container mx-auto px-6 py-16 relative z-10">
