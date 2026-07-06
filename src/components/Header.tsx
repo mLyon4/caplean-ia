@@ -36,7 +36,7 @@ const Header = () => {
             <img 
               src={capleanLogo} 
               alt="CapLean" 
-              className="h-[43px] w-[164px]"
+              className="h-[43px] w-auto"
             />
           </Link>
           
