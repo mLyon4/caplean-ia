@@ -22,6 +22,15 @@ const LinkedInReviewsCarousel = () => {
       date: "2026"
     },
     {
+      id: "7",
+      author: "Gilles Feuvrier",
+      title: "Fondateur",
+      company: "La Bonne Méthode",
+      content: "Christelle maîtrise parfaitement le sujet “Notion” et sait écouter les besoins de son client. Elle est réactive et sait mettre son expertise au profit de ses clients.",
+      rating: 5,
+      date: "2026"
+    },
+    {
       id: "1",
       author: "Anne-Gaëlle de Kinkelin-Roux",
       title: "DG et Responsable du développement commercial",
