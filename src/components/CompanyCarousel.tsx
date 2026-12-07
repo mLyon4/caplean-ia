@@ -33,6 +33,13 @@ const CompanyCarousel = () => {
       website: "https://www.perica.fr/annuaires/zdec/"
     },
     {
+      name: "CCI Auvergne-Rhône-Alpes",
+      logo: cciAuraLogo.url,
+      director: "",
+      website: "https://www.auvergne-rhone-alpes.cci.fr/",
+      wide: true
+    },
+    {
       name: "Up Neo",
       logo: "/lovable-uploads/46aedefe-2d5e-46ce-b22d-3a151da26b60.png",
       director: "Céline Mansuy Ferreira",
@@ -55,13 +62,6 @@ const CompanyCarousel = () => {
       logo: "/lovable-uploads/feecommtuveux-logo.jpg",
       director: "Coralie Moiny",
       website: "https://feecommtuveux.fr/"
-    },
-    {
-      name: "CCI Auvergne-Rhône-Alpes",
-      logo: cciAuraLogo.url,
-      director: "",
-      website: "https://www.auvergne-rhone-alpes.cci.fr/",
-      wide: true
     }
   ];
 
@@ -78,7 +78,7 @@ const CompanyCarousel = () => {
       
       {/* Logos */}
       <div className="container mx-auto px-6">
-        <div className="flex flex-wrap items-start justify-center gap-8 md:gap-12 lg:gap-16">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-10 justify-items-center items-start">
           {companies.map((company) => (
             <a
               key={company.name}
@@ -92,7 +92,7 @@ const CompanyCarousel = () => {
                   src={company.logo}
                   alt={`Logo ${company.name}`}
                   className={company.wide
-                    ? "h-8 md:h-9 lg:h-10 w-auto object-contain max-w-[200px] md:max-w-[240px] lg:max-w-[280px]"
+                    ? "h-8 md:h-9 lg:h-10 w-auto object-contain max-w-[150px] md:max-w-[180px] lg:max-w-[210px]"
                     : "h-10 md:h-12 lg:h-14 w-auto object-contain max-w-[70px] md:max-w-[90px] lg:max-w-[100px]"}
                 />
               </div>
