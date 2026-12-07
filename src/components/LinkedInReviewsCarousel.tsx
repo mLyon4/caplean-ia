@@ -13,6 +13,15 @@ interface LinkedInReview {
 const LinkedInReviewsCarousel = () => {
   const linkedInReviews: LinkedInReview[] = [
     {
+      id: "6",
+      author: "David Monavon",
+      title: "Fondateur",
+      company: "Esprit Libre Voyages",
+      content: "Nous avons la chance d'être accompagnés par Christelle dans la structuration de nos processus et la digitalisation d'Esprit Libre Voyages, notamment avec Notion. Sa valeur va bien au-delà de l'outil : elle comprend notre fonctionnement, pose les bonnes questions et transforme les points de friction en solutions concrètes, simples et adoptées par l'équipe. Je la recommande aux dirigeants de TPE-PME qui souhaitent structurer leur organisation et accompagner leur croissance plus efficacement.",
+      rating: 5,
+      date: "2026"
+    },
+    {
       id: "1",
       author: "Anne-Gaëlle de Kinkelin-Roux",
       title: "DG et Responsable du développement commercial",
