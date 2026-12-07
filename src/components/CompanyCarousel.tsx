@@ -1,5 +1,5 @@
 import { Heart } from "lucide-react";
-import espritLibreLogo from "@/assets/esprit-libre-logo.svg.asset.json";
+import espritLibreLogo from "@/assets/esprit-libre-logo-white.svg.asset.json";
 import cciAuraLogo from "@/assets/cci-aura-logo.png.asset.json";
 
 interface Company {
@@ -8,6 +8,7 @@ interface Company {
   director: string;
   website: string;
   wide?: boolean;
+  dark?: boolean;
 }
 
 const CompanyCarousel = () => {
@@ -16,7 +17,8 @@ const CompanyCarousel = () => {
       name: "Esprit Libre Voyages",
       logo: espritLibreLogo.url,
       director: "David Monavon",
-      website: "https://www.espritlibrevoyages.com/"
+      website: "https://www.espritlibrevoyages.com/",
+      dark: true
     },
     {
       name: "AC2R",
@@ -85,7 +87,7 @@ const CompanyCarousel = () => {
               rel="noopener noreferrer"
               className="flex flex-col items-center justify-center group transition-transform duration-300 hover:scale-110"
             >
-              <div className="bg-white/95 rounded-xl p-3 shadow-md">
+              <div className={`rounded-xl p-3 shadow-md ${company.dark ? "bg-primary" : "bg-white/95"}`}>
                 <img
                   src={company.logo}
                   alt={`Logo ${company.name}`}
