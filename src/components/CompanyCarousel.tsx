@@ -1,11 +1,13 @@
 import { Heart } from "lucide-react";
 import espritLibreLogo from "@/assets/esprit-libre-logo.svg.asset.json";
+import cciAuraLogo from "@/assets/cci-aura-logo.png.asset.json";
 
 interface Company {
   name: string;
   logo: string;
   director: string;
   website: string;
+  wide?: boolean;
 }
 
 const CompanyCarousel = () => {
@@ -51,6 +53,13 @@ const CompanyCarousel = () => {
       logo: "/lovable-uploads/feecommtuveux-logo.jpg",
       director: "Coralie Moiny",
       website: "https://feecommtuveux.fr/"
+    },
+    {
+      name: "CCI Auvergne-Rhône-Alpes",
+      logo: cciAuraLogo.url,
+      director: "",
+      website: "https://www.auvergne-rhone-alpes.cci.fr/",
+      wide: true
     }
   ];
 
@@ -80,7 +89,9 @@ const CompanyCarousel = () => {
                 <img
                   src={company.logo}
                   alt={`Logo ${company.name}`}
-                  className="h-10 md:h-12 lg:h-14 w-auto object-contain max-w-[70px] md:max-w-[90px] lg:max-w-[100px]"
+                  className={company.wide
+                    ? "h-8 md:h-9 lg:h-10 w-auto object-contain max-w-[200px] md:max-w-[240px] lg:max-w-[280px]"
+                    : "h-10 md:h-12 lg:h-14 w-auto object-contain max-w-[70px] md:max-w-[90px] lg:max-w-[100px]"}
                 />
               </div>
               {(company.name === "Rosalog" || company.name === "#FeeCommTuVeux" || company.name === "Up Neo") && (
