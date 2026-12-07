@@ -66,37 +66,39 @@ const CompanyCarousel = () => {
   return (
     <section className="py-12 bg-secondary rounded-3xl mx-4 md:mx-8 lg:mx-16 -mt-8 relative z-10 shadow-glow-secondary">
       {/* Title */}
-      <div className="flex items-center justify-center gap-3 mb-10 px-4">
-        <Heart className="w-5 h-5 shrink-0 text-secondary-foreground fill-secondary-foreground" />
-        <h2 className="text-2xl md:text-3xl font-bold text-secondary-foreground text-center">
+      <div className="flex items-center justify-center gap-3 mb-10">
+        <Heart className="w-6 h-6 text-white fill-white" />
+        <h2 className="text-2xl md:text-3xl font-bold text-white">
           Ils nous font confiance
         </h2>
-        <Heart className="w-5 h-5 shrink-0 text-secondary-foreground fill-secondary-foreground" />
+        <Heart className="w-6 h-6 text-white fill-white" />
       </div>
       
       {/* Logos */}
-      <div className="max-w-5xl mx-auto px-4 md:px-8">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-6 md:gap-x-8 md:gap-y-8">
+      <div className="container mx-auto px-6">
+        <div className="flex flex-wrap items-start justify-center gap-8 md:gap-12 lg:gap-16">
           {companies.map((company) => (
             <a
               key={company.name}
               href={company.website}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex min-w-0 flex-col items-center gap-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-secondary"
+              className="flex flex-col items-center justify-center group transition-transform duration-300 hover:scale-110"
             >
-              <div className="flex h-24 md:h-28 w-full items-center justify-center bg-card rounded-lg p-3 md:p-4 shadow-sm">
+              <div className="bg-white/95 rounded-xl p-3 shadow-md">
                 <img
                   src={company.logo}
                   alt={`Logo ${company.name}`}
                   className={company.wide
-                    ? "w-full h-auto max-h-12 object-contain"
-                    : "h-14 md:h-16 w-auto max-w-full object-contain"}
+                    ? "h-8 md:h-9 lg:h-10 w-auto object-contain max-w-[200px] md:max-w-[240px] lg:max-w-[280px]"
+                    : "h-10 md:h-12 lg:h-14 w-auto object-contain max-w-[70px] md:max-w-[90px] lg:max-w-[100px]"}
                 />
               </div>
-                <span className="text-xs md:text-sm font-medium text-secondary-foreground text-center leading-snug">
+              {(company.name === "Rosalog" || company.name === "#FeeCommTuVeux" || company.name === "Up Neo") && (
+                <span className="text-xs font-medium text-white/90 mt-2">
                   {company.name === "Up Neo" ? "Up Néo" : company.name}
                 </span>
+              )}
             </a>
           ))}
         </div>
