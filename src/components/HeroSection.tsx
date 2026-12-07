@@ -38,7 +38,9 @@ const HeroSection = () => {
 
           {/* Subtitle */}
           <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed reveal-up" style={{ animationDelay: '0.3s' }}>
-            Pilotage de projets ERP/CRM, Systèmes Notion sur mesure, automatisations IA et Lean BTP
+            Transformation Digitale (ERP/CRM - Notion - IA)
+            <br />
+            Optimisation des processus pour faire grandir votre entreprise
           </p>
 
           {/* CTA Buttons */}
