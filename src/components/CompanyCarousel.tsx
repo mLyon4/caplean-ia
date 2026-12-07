@@ -1,4 +1,5 @@
 import { Heart } from "lucide-react";
+import espritLibreLogo from "@/assets/esprit-libre-logo.svg.asset.json";
 
 interface Company {
   name: string;
@@ -9,6 +10,12 @@ interface Company {
 
 const CompanyCarousel = () => {
   const companies: Company[] = [
+    {
+      name: "Esprit Libre Voyages",
+      logo: espritLibreLogo.url,
+      director: "David Monavon",
+      website: "https://www.espritlibrevoyages.com/"
+    },
     {
       name: "AC2R",
       logo: "/lovable-uploads/39196d8c-0542-406b-b7ad-51e771eae56a.png",
