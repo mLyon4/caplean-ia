@@ -188,10 +188,10 @@ const ConsultanteNotion = () => {
     "@graph": [
       {
         "@type": "LocalBusiness",
-        "@id": "https://christellepicault.fr/#business",
+        "@id": "https://christelle-picault.fr/#business",
         name: "Christelle Picault - Consultante Notion",
         description: "Espace Notion sur-mesure pour PME : quartier général digital livré en 6 à 9 semaines. Formation Qualiopi finançable OPCO.",
-        url: "https://christellepicault.fr/consultante-notion-certifiee-notion-service-specialist-lyon-structuration-pilotage-pme",
+        url: "https://christelle-picault.fr/consultante-notion-certifiee-notion-service-specialist-lyon-structuration-pilotage-pme",
         address: { "@type": "PostalAddress", addressLocality: "Lyon", addressRegion: "Auvergne-Rhône-Alpes", addressCountry: "FR" },
         areaServed: [{ "@type": "Country", name: "France" }],
         priceRange: "€€",
@@ -199,7 +199,7 @@ const ConsultanteNotion = () => {
       {
         "@type": "Service",
         name: "Espace Notion sur-mesure pour PME",
-        provider: { "@id": "https://christellepicault.fr/#business" },
+        provider: { "@id": "https://christelle-picault.fr/#business" },
         serviceType: "Consulting",
         areaServed: "France",
         description: "Espace Notion livré en 6 à 9 semaines : architecture, automatisations, IA, tableau de bord, formation Qualiopi.",
@@ -224,7 +224,7 @@ const ConsultanteNotion = () => {
       <Helmet>
         <title>Espace Notion sur-mesure pour PME en 6 à 9 semaines | Christelle Picault</title>
         <meta name="description" content="Reprenez le contrôle de votre PME : un Espace Notion sur-mesure livré en 6 à 9 semaines. Formation Qualiopi finançable OPCO." />
-        <link rel="canonical" href="https://christellepicault.fr/consultante-notion-certifiee-notion-service-specialist-lyon-structuration-pilotage-pme" />
+        <link rel="canonical" href="https://christelle-picault.fr/consultante-notion-certifiee-notion-service-specialist-lyon-structuration-pilotage-pme" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Espace Notion sur-mesure pour PME en 6 à 9 semaines" />
         <meta property="og:description" content="Le quartier général digital de votre PME — adopté par vos équipes, piloté par vos KPI. Formation Qualiopi finançable OPCO." />
