@@ -80,7 +80,7 @@ const AboutSection = () => {
               
               {/* Floating stats card */}
               <div className="absolute -bottom-6 -right-6 glass-premium rounded-2xl p-6 shadow-elegant-lg">
-                <div className="text-4xl font-bold text-gradient-primary mb-1">20+</div>
+                <div className="text-4xl font-bold text-gradient-primary mb-1">25+</div>
                 <div className="text-sm text-muted-foreground">Années d'expérience</div>
               </div>
             </div>
