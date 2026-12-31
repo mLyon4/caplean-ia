@@ -40,7 +40,7 @@ const AboutSection = () => {
   ];
 
   const expertises = [
-    "Plus de 20 ans d'expérience en pilotage de projets",
+    "Plus de 25 ans d'expérience en pilotage de projets",
     "Spécialiste Notion, ERP, Lean management, automatisation IA",
     "Appartenance à un collectif d'experts"
   ];
